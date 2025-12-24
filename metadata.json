@@ -1,0 +1,5 @@
+{
+  "name": "Clue Master Detective",
+  "description": "A digital notebook for the game of Clue. Track players, manage cards, and deduce solutions by recording hypotheses and automatically calculating excluded cards.",
+  "requestFramePermissions": []
+}
